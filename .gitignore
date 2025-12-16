@@ -1,0 +1,17 @@
+cat > .gitignore <<EOF
+# Gradle
+.gradle/
+build/
+
+# Android
+app/build/
+local.properties
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+EOF
